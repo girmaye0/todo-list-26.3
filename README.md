@@ -1,16 +1,31 @@
-# React + Vite
+# Todo List React App
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A lightweight, modern task management web application built with React, Vite, and Node.js. This project provides a clean layout to track daily todos, review resources, take notes, and code out applications efficiently.
 
-Currently, two official plugins are available:
+# Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+_Fast Development Build:_ Powered by Vite for near-instant hot module replacement (HMR).
+_Modern CSS Layout:_ Perfectly centered flexbox interface keeping text and bullet markers tightly aligned.
+_Component Architecture:_ Built using scalable React functional components.
 
-## React Compiler
+# Installation Instructions
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Follow these steps to set up the project locally on your machine:
 
-## Expanding the Oxlint configuration
+1. _Clone the repository:_
+   ```bash
+   git clone [https://github.com/girmaye0/todo-list-26.3.git]
+   ```
+2. Navigate into the project directory:
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+````bash
+    cd todo-list-26.3
+
+3. Install the dependencies:
+ ```bash
+   npm install
+4. Run the development server
+  ```bash
+    npm run dev
+5. Code as per the requirement and see the update on the browser!
+````
